@@ -98,7 +98,7 @@ body {
 }
 
 #spooky #body #feet {
-    position:absoulte ;
+    position: absolute;
     display: flex;
     bottom: -18px;
     width: 180px;
